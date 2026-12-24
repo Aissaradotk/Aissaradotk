@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="220" viewBox="0 0 920 220" role="img" aria-labelledby="title desc">
+  <title id="title">Aissara Khunjitdamri terminal introduction</title>
+  <desc id="desc">Light terminal window showing whoami, Aissara Khunjitdamri, and Information Technology student.</desc>
+  <defs>
+    <style>
+      .bg { fill: #F7FAFC; }
+      .window { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1; }
+      .bar { fill: #EDF2F7; }
+      .muted { fill: #64748B; }
+      .prompt { fill: #0891B2; }
+      .text { fill: #172033; }
+      .role { fill: #047857; }
+      .cursor { fill: #0891B2; }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor { opacity: 1; }
+      }
+    </style>
+  </defs>
+  <rect class="bg" width="920" height="220" rx="12"/>
+  <rect class="window" x="30" y="24" width="860" height="172" rx="10"/>
+  <path class="bar" d="M30 34a10 10 0 0 1 10-10h840a10 10 0 0 1 10 10v28H30z"/>
+  <circle cx="54" cy="43" r="5" fill="#94A3B8"/>
+  <circle cx="72" cy="43" r="5" fill="#94A3B8"/>
+  <circle cx="90" cy="43" r="5" fill="#94A3B8"/>
+  <text x="458" y="47" text-anchor="middle" class="muted" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13">aissara@profile</text>
+  <text x="62" y="92" class="prompt" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18">~ $</text>
+  <text x="108" y="92" class="text" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18">whoami</text>
+  <rect class="cursor" x="188" y="76" width="10" height="20" rx="1">
+    <animate attributeName="opacity" values="1;1;0;0" dur="1.8s" repeatCount="indefinite"/>
+  </rect>
+  <text x="62" y="132" class="text" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="29" font-weight="700">Aissara Khunjitdamri</text>
+  <text x="62" y="164" class="role" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16">Information Technology Student | Cooperative Education Candidate</text>
+</svg>

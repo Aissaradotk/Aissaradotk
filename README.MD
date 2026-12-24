@@ -1,113 +1,54 @@
-# Hi, I'm Aissara Khunjitdamri
+<div align="center">
 
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,55:102A43,100:06B6D4&height=230&section=header&text=AISSARA%20KHUNJITDAMRI&fontSize=34&fontColor=E6F7FF&fontAlignY=36&animation=fadeIn&desc=INFORMATION%20TECHNOLOGY%20%7C%20COOPERATIVE%20EDUCATION%20CANDIDATE&descSize=14&descAlignY=56"
-    width="100%"
-    alt="Aissara Khunjitdamri — Information Technology student and cooperative education candidate"
-  />
-</p>
+[![Dark theme](https://img.shields.io/badge/Theme-Dark-0B1020?style=flat-square&logo=github)](./assets/hero-dark.svg)
+[![Light theme](https://img.shields.io/badge/Theme-Light-F7FAFC?style=flat-square&logo=github)](./assets/hero-light.svg)
 
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=67E8F9&center=true&vCenter=true&width=680&lines=Building+practical+software+solutions;Learning+by+creating+and+iterating;Turning+real-world+problems+into+useful+technology"
-    alt="Animated introduction: building practical software solutions, learning by creating, and solving real-world problems"
-  />
-</p>
+</div>
 
-<p align="center">
-  <a href="https://github.com/Aissaradotk">
-    <img src="https://komarev.com/ghpvc/?username=Aissaradotk&label=PROFILE%20VIEWS&color=0891B2&style=flat" alt="Profile views counter" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Aissaradotk?tab=repositories">Explore my repositories</a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" width="100%" alt="Aissara Khunjitdamri — Information Technology Student and Cooperative Education Candidate" />
+</picture>
 
 ## About
 
-I am an **Information Technology student** and **Cooperative Education Candidate** interested in building useful software and learning how technology works end to end.
+Information Technology student and **Cooperative Education Candidate** focused on software and web development, databases, server administration, and networking.
 
-I enjoy software development, web development, database management, server administration, networking, and internet technologies. Through practical projects, I keep developing my problem-solving skills, exploring new tools, and learning to collaborate on real-world solutions.
-
-## Tech Stack
-
-The technologies below are reflected in my public project repositories.
-
-| Area | Technologies |
-| --- | --- |
-| **Frontend** | React Native, Expo, TypeScript, JavaScript, CSS |
-| **Backend** | Node.js, Express.js, PHP |
-| **Database** | MySQL |
-| **Tools** | Git, GitHub, npm |
-| **Other** | Python |
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,css&theme=dark" height="42" alt="React, TypeScript, JavaScript, and CSS icons" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php&theme=dark" height="42" alt="Node.js, Express, and PHP icons" />
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,npm,python&theme=dark" height="42" alt="MySQL, Git, GitHub, npm, and Python icons" />
-</p>
+**Currently:** looking for a cooperative education placement.
 
 ## Featured Projects
 
-### [DormEase](https://github.com/Aissaradotk/Dormease)
+| Project | Problem | What I built | Tech |
+| :--- | :--- | :--- | :--- |
+| [**HANICOOL**](https://github.com/Aissaradotk/HANICOOL) | TODO: add the original problem and target users. | Mobile application with a backend and MySQL integration. | TypeScript, JavaScript, React Native, Expo, Node.js, Express.js, MySQL |
+| [**DormEase**](https://github.com/Aissaradotk/Dormease) | TODO: add the exact dormitory problem being solved. | Dormitory management with an automated bank QR-code payment system. | TODO: private repository; technology details not confirmed |
+| [**Cloud-of-code**](https://github.com/Aissaradotk/Cloud-of-code) | TODO: add the course or student problem addressed. | Python programming course examples and source-code templates. | Python |
 
-A **Dormitory Management System** with an automated bank QR-code payment system designed to support fee-free transactions. The repository is not publicly accessible, so its technology stack is not listed here.
+## Tech Stack
 
-### [HANICOOL](https://github.com/Aissaradotk/HANICOOL)
+| Frontend | Backend | Database | Tools |
+| :--- | :--- | :--- | :--- |
+| React Native | Node.js | MySQL | Git |
+| Expo | Express.js |  | GitHub |
+| TypeScript | PHP |  | npm |
+| JavaScript | Python |  |  |
+| CSS |  |  |  |
 
-An Expo and React Native application with a Node.js/Express backend and MySQL integration.
-
-**Stack:** TypeScript, JavaScript, React Native, Expo, Express.js, MySQL
-
-### [Cloud-of-code](https://github.com/Aissaradotk/Cloud-of-code)
-
-Python programming course examples and source-code templates for the Computer Programming course.
-
-**Stack:** Python
-
-## Currently Learning
-
-I am currently studying **Information Technology**, with a focus on:
-
-- Software and web development
-- Database management
-- Server administration and networking
-- Internet technologies
-
-My goal is to keep improving my programming and problem-solving skills, build practical solutions, and grow into a well-rounded IT professional.
-
-## GitHub Statistics
+## GitHub Activity
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Aissaradotk&show_icons=true&hide_border=true&bg_color=0B1020&title_color=67E8F9&text_color=C8D4E3&icon_color=38BDF8"
+    src="https://github-readme-stats.vercel.app/api?username=Aissaradotk&show_icons=true&hide_border=true&theme=transparent&title_color=0891B2&text_color=64748B&icon_color=0891B2"
     height="165"
     alt="GitHub statistics for Aissaradotk"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aissaradotk&layout=compact&hide_border=true&bg_color=0B1020&title_color=67E8F9&text_color=C8D4E3"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aissaradotk&layout=compact&hide_border=true&theme=transparent&title_color=0891B2&text_color=64748B"
     height="165"
-    alt="Most-used programming languages in public repositories"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=Aissaradotk&theme=dark&hide_border=true&background=0B1020&ring=22D3EE&fire=38BDF8&currStreakLabel=67E8F9"
-    height="165"
-    alt="GitHub contribution streak"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://ghchart.rshah.org/22D3EE/Aissaradotk"
-    width="100%"
-    alt="GitHub contribution graph for Aissara Khunjitdamri"
+    alt="Most-used programming languages in Aissaradotk's public repositories"
   />
 </p>
 
 ## Contact
 
-The best way to reach me here is through [GitHub](https://github.com/Aissaradotk).
+[GitHub](https://github.com/Aissaradotk) · [Repositories](https://github.com/Aissaradotk?tab=repositories)
