@@ -1,0 +1,83 @@
+<div align="center">
+
+![Aissaradotk profile banner](https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:06B6D4&height=190&section=header&text=Aissaradotk&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38)
+
+### University Student | Aspiring Software Developer
+
+[![Explore my repositories](https://img.shields.io/badge/Explore-My%20Repositories-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aissaradotk?tab=repositories)
+[![Open to internship](https://img.shields.io/badge/Open%20to-Internship-06B6D4?style=for-the-badge)](https://github.com/Aissaradotk)
+
+</div>
+
+---
+
+## About Me
+
+Hi, I'm **Aissaradotk** — a university student interested in building web and mobile applications. I'm looking for an internship where I can contribute to real projects, learn from a development team, and continue growing my software engineering skills.
+
+I enjoy learning by building, exploring both frontend and backend development, and turning ideas into practical projects.
+
+## What I'm Focusing On
+
+- **Web Development** — building interactive applications with React and modern JavaScript.
+- **Mobile Development** — exploring cross-platform apps with React Native and Expo.
+- **Backend & Databases** — creating APIs and database-backed features with Node.js, Express, and MySQL.
+- **Learning by Building** — applying what I learn through coursework and personal projects.
+
+## Tech Stack & Tools
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Frontend & Mobile**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+
+**Backend & Database**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+## Featured Projects
+
+### [DormEase — Dorm Management System](https://github.com/Aissaradotk/Dormease)
+
+A dormitory management app with room and tenant management, rent payment tracking, role-based access, and a basic FAQ chatbot.
+
+**Built with:** React, Vite, Node.js, Express, MySQL
+
+### [HR Manager & Salary Analytics](https://github.com/Aissaradotk/Std6730202564IPFinal2026)
+
+A staff management and salary analytics project featuring employee records and K-Means clustering for salary analysis.
+
+**Built with:** React Native, Expo, Node.js, Express, MySQL
+
+## Learning Projects
+
+- [HANICOOL](https://github.com/Aissaradotk/HANICOOL) — An Expo and React Native application project.
+- [Cloud-of-code](https://github.com/Aissaradotk/Cloud-of-code) — Programming exercises and coursework.
+
+## GitHub
+
+<div align="center">
+
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=Aissaradotk&show_icons=true&hide_border=true&theme=tokyonight)](https://github.com/Aissaradotk)
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aissaradotk&layout=compact&hide_border=true&theme=tokyonight)](https://github.com/Aissaradotk?tab=repositories)
+
+</div>
+
+---
+
+<div align="center">
+
+*Thanks for visiting my profile!*
+
+</div>
