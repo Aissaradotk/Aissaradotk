@@ -61,23 +61,38 @@ I'm always eager to explore new technologies, solve problems, and turn innovativ
 
 A dormitory management app with room and tenant management, rent payment tracking, role-based access, and a basic FAQ chatbot.
 
+**Status:** In Development
+
 **Built with:** React, Vite, Node.js, Express, MySQL
+
+<img src="https://raw.githubusercontent.com/Aissaradotk/Dormease/main/real_screenshots/real_1_dashboard.png" alt="DormEase dashboard screenshot" width="100%">
 
 ### [HR Manager & Salary Analytics](https://github.com/Aissaradotk/Std6730202564IPFinal2026)
 
 A staff management and salary analytics project featuring employee records and K-Means clustering for salary analysis.
 
+**Status:** Completed
+
 **Built with:** React Native, Expo, Node.js, Express, MySQL
 
 ### [HANICOOL](https://github.com/Aissaradotk/HANICOOL)
 
-An Expo and React Native mobile application project.
+An Expo-based React Native mobile application project for exploring cross-platform app development and file-based navigation.
+
+**Status:** In Development
 
 **Built with:** React Native, Expo, TypeScript
 
 ### [Cloud-of-code](https://github.com/Aissaradotk/Cloud-of-code)
 
-A collection of programming coursework, lab work, and coding exercises.
+A collection of Python coursework, weekly labs, quizzes, and assignments, including an expense calculator.
+
+**Built with:** Python
+
+## Contact
+
+- **Email:** [Aissara@ku.th](mailto:Aissara@ku.th)
+- **GitHub:** [github.com/Aissaradotk](https://github.com/Aissaradotk)
 
 ## GitHub Stats & Activity
 
