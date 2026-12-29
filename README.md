@@ -13,9 +13,13 @@
 
 ## About Me
 
-Hi, I'm **Aissara Khunjitdamri** — a university student interested in building web and mobile applications. I'm looking for an internship where I can contribute to real projects, learn from a development team, and continue growing my software engineering skills.
+Hi, I'm **Aissara Khunjitdamri** — a university student passionate about **Full-Stack Development, IoT, and Software Engineering**.
 
-I enjoy learning by building, exploring both frontend and backend development, and turning ideas into practical projects.
+I'm currently looking for an internship opportunity where I can contribute to real-world projects, collaborate with experienced developers, and continuously improve my technical skills.
+
+I enjoy learning through hands-on experience, exploring both frontend and backend technologies, building web and mobile applications, and developing IoT solutions that connect software with the real world.
+
+I'm always eager to explore new technologies, solve problems, and turn innovative ideas into practical, secure, and efficient applications.
 
 ## What I'm Focusing On
 
