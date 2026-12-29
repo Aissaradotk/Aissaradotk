@@ -2,7 +2,7 @@
 
 ![Aissara Khunjitdamri profile banner](https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:06B6D4&height=190&section=header&text=Aissara%20Khunjitdamri&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38)
 
-### University Student | Aspiring Software Developer
+### Digital Science & Technology Student | Aspiring Software Developer & IoT Enthusiast
 
 [![Explore my repositories](https://img.shields.io/badge/Explore-My%20Repositories-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aissaradotk?tab=repositories)
 [![Open to internship](https://img.shields.io/badge/Open%20to-Internship-06B6D4?style=for-the-badge)](https://github.com/Aissaradotk)
