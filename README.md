@@ -98,7 +98,6 @@ A collection of Python coursework, weekly labs, quizzes, and assignments, includ
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aissaradotk&amp;theme=github_dark" alt="GitHub profile statistics" width="49%">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aissaradotk&amp;theme=github_dark" alt="Languages by repository" width="49%">
   <br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aissaradotk&amp;theme=tokyo-night" alt="GitHub contribution activity graph" width="100%">
 </div>
 
 ---
