@@ -23,10 +23,11 @@ I'm always eager to explore new technologies, solve problems, and turn innovativ
 
 ## What I'm Focusing On
 
-- **Web Development** — building interactive applications with React and modern JavaScript.
-- **Mobile Development** — exploring cross-platform apps with React Native and Expo.
-- **Backend & Databases** — creating APIs and database-backed features with Node.js, Express, and MySQL.
-- **Learning by Building** — applying what I learn through coursework and personal projects.
+- **Web Development** — Building interactive web applications using React and modern JavaScript.
+- **Mobile Development** — Developing cross-platform mobile applications with React Native and Expo.
+- **Backend & Databases** — Building APIs and backend systems integrated with databases using Node.js, Express, and MySQL.
+- **IoT Development** — Exploring and developing Internet of Things (IoT) solutions by connecting devices, sensors, and software to create smart applications.
+- **Learning by Building** — Gaining hands-on experience by applying knowledge from coursework and self-learning to personal projects and real-world applications.
 
 ## Tech Stack & Tools
 
