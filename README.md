@@ -65,8 +65,6 @@ A dormitory management app with room and tenant management, rent payment trackin
 
 **Built with:** React, Vite, Node.js, Express, MySQL
 
-<img src="https://raw.githubusercontent.com/Aissaradotk/Dormease/main/real_screenshots/real_1_dashboard.png" alt="DormEase dashboard screenshot" width="100%">
-
 ### [HR Manager & Salary Analytics](https://github.com/Aissaradotk/Std6730202564IPFinal2026)
 
 A staff management and salary analytics project featuring employee records and K-Means clustering for salary analysis.
