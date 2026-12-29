@@ -13,7 +13,7 @@
 
 ## About Me
 
-Hi, I'm **Aissara Khunjitdamri** — a university student passionate about **Full-Stack Development, IoT, and Software Engineering**.
+Hi, I'm **Aissara Khunjitdamri**, a 3rd-year Digital Science and Technology student at **Kasetsart University Sriracha Campus**, passionate about **Full-Stack Development, IoT, and Software Engineering**.
 
 I'm currently looking for an internship opportunity where I can contribute to real-world projects, collaborate with experienced developers, and continuously improve my technical skills.
 
