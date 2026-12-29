@@ -79,15 +79,6 @@ An Expo and React Native mobile application project.
 
 A collection of programming coursework, lab work, and coding exercises.
 
-## GitHub
-
-<div align="center">
-
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=Aissaradotk&show_icons=true&hide_border=true&theme=tokyonight)](https://github.com/Aissaradotk)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aissaradotk&layout=compact&hide_border=true&theme=tokyonight)](https://github.com/Aissaradotk?tab=repositories)
-
-</div>
-
 ---
 
 <div align="center">
