@@ -1,6 +1,6 @@
 <div align="center">
 
-![Aissaradotk profile banner](https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:06B6D4&height=190&section=header&text=Aissaradotk&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38)
+![Aissara Khunjitdamri profile banner](https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:06B6D4&height=190&section=header&text=Aissara%20Khunjitdamri&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38)
 
 ### University Student | Aspiring Software Developer
 
@@ -13,7 +13,7 @@
 
 ## About Me
 
-Hi, I'm **Aissaradotk** — a university student interested in building web and mobile applications. I'm looking for an internship where I can contribute to real projects, learn from a development team, and continue growing my software engineering skills.
+Hi, I'm **Aissara Khunjitdamri** — a university student interested in building web and mobile applications. I'm looking for an internship where I can contribute to real projects, learn from a development team, and continue growing my software engineering skills.
 
 I enjoy learning by building, exploring both frontend and backend development, and turning ideas into practical projects.
 
