@@ -69,10 +69,15 @@ A staff management and salary analytics project featuring employee records and K
 
 **Built with:** React Native, Expo, Node.js, Express, MySQL
 
-## Learning Projects
+### [HANICOOL](https://github.com/Aissaradotk/HANICOOL)
 
-- [HANICOOL](https://github.com/Aissaradotk/HANICOOL) — An Expo and React Native application project.
-- [Cloud-of-code](https://github.com/Aissaradotk/Cloud-of-code) — Programming exercises and coursework.
+An Expo and React Native mobile application project.
+
+**Built with:** React Native, Expo, TypeScript
+
+### [Cloud-of-code](https://github.com/Aissaradotk/Cloud-of-code)
+
+A collection of programming coursework, lab work, and coding exercises.
 
 ## GitHub
 
